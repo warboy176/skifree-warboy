@@ -1509,7 +1509,7 @@ Operator direction from the daily report lands here.
 - [!] Grow the achievements registry to cover the current scorable interactions (quality-audit)  <!-- blocked: pipeline NOT started: reasoner decompose failed: HTTPError:  -->
 
 - [!] Define a new Warboy-designed chase antagonist sprite using original code-drawn art in the canvas  <!-- blocked: pipeline NOT started: reasoner decompose failed: HTTPError:  -->
-- [ ] Implement antagonist spawn logic that triggers after 30 seconds of player inactivity (no input or movement)
+- [!] Implement antagonist spawn logic that triggers after 30 seconds of player inactivity (no input or movement)  <!-- blocked: pipeline NOT started: reasoner decompose failed: TimeoutErro -->
 - [ ] Add antagonist movement pattern: slow initial approach, then increasing speed and erratic pathing when within 100px of player
 - [ ] Ensure antagonist does not spawn during player jump or crash states, and only appears during active skiing
 - [ ] Implement dynamic terrain biomes (lodge → open slope → forest → night) with changing background art and ambient sound cues
