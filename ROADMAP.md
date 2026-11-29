@@ -1512,6 +1512,6 @@ Operator direction from the daily report lands here.
 - [!] Implement antagonist spawn logic that triggers after 30 seconds of player inactivity (no input or movement)  <!-- blocked: pipeline NOT started: reasoner decompose failed: TimeoutErro -->
 - [!] Add antagonist movement pattern: slow initial approach, then increasing speed and erratic pathing when within 100px of player  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 - [!] Ensure antagonist does not spawn during player jump or crash states, and only appears during active skiing  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
-- [ ] Implement dynamic terrain biomes (lodge → open slope → forest → night) with changing background art and ambient sound cues
+- [!] Implement dynamic terrain biomes (lodge → open slope → forest → night) with changing background art and ambient sound cues  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 - [ ] Introduce style-based scoring: bonus points for slaloming close to NPCs, with visual feedback on hit proximity
 - [ ] Create a persistent achievements registry with data-driven unlock logic, extending existing system to cover new mechanics like jumps and combos
