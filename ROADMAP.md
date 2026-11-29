@@ -1507,3 +1507,8 @@ Operator direction from the daily report lands here.
 - [!] Grow the achievements registry to cover the current scorable interactions (quality-audit)  <!-- blocked: pipeline NOT started: reasoner decompose failed: HTTPError:  -->
 
 - [!] Grow the achievements registry to cover the current scorable interactions (quality-audit)  <!-- blocked: pipeline NOT started: reasoner decompose failed: HTTPError:  -->
+
+- [ ] Add original Warboy-designed chase antagonist with unique movement pattern and visual style, appearing after 30 seconds of inactivity
+- [ ] Implement dynamic terrain biomes (lodge → open slope → forest → night) with changing background art and ambient sound cues
+- [ ] Introduce style-based scoring: bonus points for slaloming close to NPCs, with visual feedback on hit proximity
+- [ ] Create a persistent achievements registry with data-driven unlock logic, extending existing system to cover new mechanics like jumps and combos
