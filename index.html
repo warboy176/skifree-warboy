@@ -181,6 +181,7 @@ if (autoplay.enabled) {
     checkPlayerCollisionWithSkiers(dt);
     if (player.crashed) updateAchievementsOnEvent('npcSkierHit', 1);
     updateSnowDemonSpeed(dt);
+    updateStyleBonusCounter(dt);
   }
   // ---------------------------------------------------------------------------
   const player = {
