@@ -1514,7 +1514,8 @@ Operator direction from the daily report lands here.
 - [!] Ensure antagonist does not spawn during player jump or crash states, and only appears during active skiing  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 - [!] Implement dynamic terrain biomes (lodge → open slope → forest → night) with changing background art and ambient sound cues  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 - [!] Add a function to calculate the horizontal distance between the player and each NPC skier  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
-- [ ] Add a function to detect when the player is within slalom proximity (within 30px) of an NPC skier
+- [ ] Add a function to calculate the distance between the player and an NPC skier using their x and y positions
+- [ ] Add a function to check if the player is within 30px horizontal proximity of any NPC skier and return true if so
 - [ ] Add a function to trigger a 'near miss' visual cue (e.g., brief screen shake or color flash) when proximity is detected
 - [ ] Implement visual feedback (e.g., brief glow or trail) when player passes near an NPC
 - [ ] Introduce style points for close passes to NPCs, scaling with proximity and distance
