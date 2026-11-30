@@ -1517,7 +1517,7 @@ Operator direction from the daily report lands here.
 - [!] Add a function to calculate the distance between the player and an NPC skier using their x and y positions  <!-- blocked: pipeline NOT started: reasoner decompose failed: HTTPError:  -->
 - [!] Add a function to check if the player is within 30px horizontal proximity of any NPC skier and return true if so  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Add a function to trigger a 'near miss' visual cue (e.g., brief screen shake or color flash) when proximity is detected  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
-- [ ] Add a 'nearMiss' flag to the NPC Skier class that triggers when player is within 50px horizontally and 100px vertically
+- [!] Add a 'nearMiss' flag to the NPC Skier class that triggers when player is within 50px horizontally and 100px vertically  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [ ] Create a function to draw a brief glowing trail effect on the player when nearMiss is true, lasting 150ms
 - [ ] Update the player's update loop to check proximity to NPCs and set nearMiss flag if conditions are met
 - [ ] Ensure the glow effect is drawn only once per near-miss event and resets after timeout
