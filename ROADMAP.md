@@ -1522,5 +1522,5 @@ Operator direction from the daily report lands here.
 - [!] Update the player's update loop to check proximity to NPCs and set nearMiss flag if conditions are met  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [!] Ensure the glow effect is drawn only once per near-miss event and resets after timeout  <!-- blocked: pipeline: item INCOMPLETE — 1/5 landed, 0 unspecifiable, 2 e -->
 - [!] Introduce style points for close passes to NPCs, scaling with proximity and distance  <!-- blocked: pipeline NOT started: reasoner decompose failed: TimeoutErro -->
-- [ ] Update score display to show real-time style bonus counter
+- [x] Update score display to show real-time style bonus counter
 - [ ] Create a persistent achievements registry with data-driven unlock logic, extending existing system to cover new mechanics like jumps and combos
