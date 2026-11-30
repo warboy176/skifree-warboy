@@ -12867,6 +12867,20 @@ function initStyleBonusCounter() {
   game.styleBonusDisplay = '0';
 }
 
+function updateStyleBonusCounter(dt) {
+    if (game.styleBonusDisplay === undefined) game.styleBonusDisplay = '0';
+    if (game.styleBonus === undefined) game.styleBonus = 0;
+    if (game.trickMultiplierStartTime === undefined) game.trickMultiplierStartTime = Date.now();
+    
+    const trickMultiplier = Math.max(0, (Date.now() - game.trickMultiplierStartTime) / 10000);
+    const bonusIncrease = STYLE_ACTION_BASE_POINTS * (1 + trickMultiplier) * (dt / 1000);
+    const cappedBonus = Math.min(STYLE_SCORE_DELTA_RATE, game.styleBonus + bonusIncrease);
+    
+    game.styleBonus = cappedBonus;
+    game.styleBonusDisplay = game.styleBonus.toFixed(1);
+}
+
+
 
 
 
