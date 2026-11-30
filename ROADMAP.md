@@ -1520,7 +1520,7 @@ Operator direction from the daily report lands here.
 - [!] Add a 'nearMiss' flag to the NPC Skier class that triggers when player is within 50px horizontally and 100px vertically  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [!] Create a function to draw a brief glowing trail effect on the player when nearMiss is true, lasting 150ms  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [!] Update the player's update loop to check proximity to NPCs and set nearMiss flag if conditions are met  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
-- [ ] Ensure the glow effect is drawn only once per near-miss event and resets after timeout
+- [!] Ensure the glow effect is drawn only once per near-miss event and resets after timeout  <!-- blocked: pipeline: item INCOMPLETE — 1/5 landed, 0 unspecifiable, 2 e -->
 - [ ] Introduce style points for close passes to NPCs, scaling with proximity and distance
 - [ ] Update score display to show real-time style bonus counter
 - [ ] Create a persistent achievements registry with data-driven unlock logic, extending existing system to cover new mechanics like jumps and combos
