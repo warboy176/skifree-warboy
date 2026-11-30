@@ -1839,6 +1839,8 @@ updateGameEndStats();
 function initGameState() {
     game.state = GameState.PAUSED;
 }
+initStyleBonusCounter();
+
 initPlayerInactivityState();
 
 initPlayerInactivityTracker();
@@ -12859,6 +12861,12 @@ function saveGameProgress() {
   localStorage.setItem(SCORE_KEY, JSON.stringify(game.achievements));
   localStorage.setItem(EVENTLOG_KEY, JSON.stringify(game.unlockedAchievements));
 }
+
+function initStyleBonusCounter() {
+  game.styleBonus = 0;
+  game.styleBonusDisplay = '0';
+}
+
 
 
 
