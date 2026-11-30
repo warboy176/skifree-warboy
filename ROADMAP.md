@@ -1516,7 +1516,7 @@ Operator direction from the daily report lands here.
 - [!] Add a function to calculate the horizontal distance between the player and each NPC skier  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Add a function to calculate the distance between the player and an NPC skier using their x and y positions  <!-- blocked: pipeline NOT started: reasoner decompose failed: HTTPError:  -->
 - [!] Add a function to check if the player is within 30px horizontal proximity of any NPC skier and return true if so  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
-- [ ] Add a function to trigger a 'near miss' visual cue (e.g., brief screen shake or color flash) when proximity is detected
+- [!] Add a function to trigger a 'near miss' visual cue (e.g., brief screen shake or color flash) when proximity is detected  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 - [ ] Implement visual feedback (e.g., brief glow or trail) when player passes near an NPC
 - [ ] Introduce style points for close passes to NPCs, scaling with proximity and distance
 - [ ] Update score display to show real-time style bonus counter
