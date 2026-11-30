@@ -1758,6 +1758,8 @@ drawMoon(ctx);
     drawWarboyChase();drawYeti();drawSkier();
     for(const o of ordered)if(o.y>=player.y)drawObstacle(o);
     ctx.restore();drawHUD();
+drawStyleBonusCounter();
+
 drawEncounterBadge(ctx);
 
 renderSkinSelectorNPCs();
@@ -12880,6 +12882,14 @@ function updateStyleBonusCounter(dt) {
     game.styleBonus = cappedBonus;
     game.styleBonusDisplay = game.styleBonus.toFixed(1);
 }
+
+function drawStyleBonusCounter() {
+  ctx.fillStyle = '#ffffff';
+  ctx.font = '16px sans-serif';
+  ctx.textAlign = 'right';
+  ctx.fillText(game.styleBonusDisplay, W - 100, HUD_H - 20);
+}
+
 
 
 
