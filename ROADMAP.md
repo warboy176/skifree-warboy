@@ -1536,7 +1536,7 @@ Operator direction from the daily report lands here.
 - [x] Integrate 'resetMultiplierOnHazard' into the existing collision detection logic for trees, oil slicks, and obstacles
 - [!] Create a persistent achievements registry with data-driven unlock logic and original art for each unlock  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 
-- [ ] Define a new ChaseAntagonist class with a single frame of original pixel art drawn in code
+- [!] Define a new ChaseAntagonist class with a single frame of original pixel art drawn in code  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [ ] Implement logic to spawn the ChaseAntagonist after 15 seconds of no player input
 - [ ] Add movement logic where the ChaseAntagonist follows the player with a base speed
 - [ ] Increase the ChaseAntagonist's speed over time as it chases
