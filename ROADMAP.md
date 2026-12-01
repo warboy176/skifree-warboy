@@ -1527,5 +1527,8 @@ Operator direction from the daily report lands here.
 
 - [!] Add original Warboy-designed chase antagonist creature with unique movement pattern and visual style  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 - [!] Implement dynamic terrain biomes transitioning as player descends (e.g., snowfield → forest → night)  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
-- [ ] Introduce style-based scoring system with multipliers for close slaloms and crashes through NPCs
+- [ ] Add a style score counter that increments on close passes to NPCs without collision
+- [ ] Implement a multiplier system that increases when the player performs consecutive close slaloms or crashes through NPCs
+- [ ] Display the current style score and multiplier on the HUD with visual feedback
+- [ ] Reset the multiplier to 1 when the player hits a tree, oil slick, or crashes into an obstacle
 - [ ] Create a persistent achievements registry with data-driven unlock logic and original art for each unlock
