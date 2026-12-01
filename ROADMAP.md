@@ -1536,7 +1536,11 @@ Operator direction from the daily report lands here.
 - [x] Integrate 'resetMultiplierOnHazard' into the existing collision detection logic for trees, oil slicks, and obstacles
 - [!] Create a persistent achievements registry with data-driven unlock logic and original art for each unlock  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 
-- [ ] Add original animated chase antagonist (Warboy's own creature design) that spawns after 15 seconds of inactivity and pursues player with increasing speed
+- [ ] Define a new ChaseAntagonist class with a single frame of original pixel art drawn in code
+- [ ] Implement logic to spawn the ChaseAntagonist after 15 seconds of no player input
+- [ ] Add movement logic where the ChaseAntagonist follows the player with a base speed
+- [ ] Increase the ChaseAntagonist's speed over time as it chases
+- [ ] Ensure the ChaseAntagonist only appears and moves during PLAYING state and does not interfere with existing game loop or collision system
 - [ ] Implement dynamic terrain biome transitions (lodge → open slope → forest → night) with original code-drawn visual shifts and ambient audio cues
 - [ ] Introduce style scoring system with multipliers for slaloming close to NPCs, crashing through obstacles, and landing jumps, displayed in real-time with animated feedback
 - [ ] Add persistent achievements registry with data-driven unlock logic for new mechanics: 'Forest Fugitive' (survive 10 forest seconds), 'Night Runner' (complete 1 night segment), 'Jump King' (land 5 consecutive jumps)
