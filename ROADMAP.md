@@ -1532,5 +1532,6 @@ Operator direction from the daily report lands here.
 - [!] Display the styleScore on screen in the HUD using the existing score rendering infrastructure  <!-- blocked: pipeline NOT started: reasoner decompose failed: TimeoutErro -->
 - [!] Implement a multiplier system that increases when the player performs consecutive close slaloms or crashes through NPCs  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Display the current style score and multiplier on the HUD with visual feedback  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
-- [ ] Reset the multiplier to 1 when the player hits a tree, oil slick, or crashes into an obstacle
+- [ ] Add a 'resetMultiplierOnHazard' function that sets the multiplier to 1 when the player collides with a tree, oil slick, or any obstacle
+- [ ] Integrate 'resetMultiplierOnHazard' into the existing collision detection logic for trees, oil slicks, and obstacles
 - [ ] Create a persistent achievements registry with data-driven unlock logic and original art for each unlock
