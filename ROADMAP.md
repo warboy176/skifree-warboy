@@ -1526,6 +1526,6 @@ Operator direction from the daily report lands here.
 - [!] Create a persistent achievements registry with data-driven unlock logic, extending existing system to cover new mechanics like jumps and combos  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 
 - [!] Add original Warboy-designed chase antagonist creature with unique movement pattern and visual style  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
-- [ ] Implement dynamic terrain biomes transitioning as player descends (e.g., snowfield → forest → night)
+- [!] Implement dynamic terrain biomes transitioning as player descends (e.g., snowfield → forest → night)  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [ ] Introduce style-based scoring system with multipliers for close slaloms and crashes through NPCs
 - [ ] Create a persistent achievements registry with data-driven unlock logic and original art for each unlock
