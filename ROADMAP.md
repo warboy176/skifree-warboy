@@ -1535,3 +1535,8 @@ Operator direction from the daily report lands here.
 - [!] Add a 'resetMultiplierOnHazard' function that sets the multiplier to 1 when the player collides with a tree, oil slick, or any obstacle  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [x] Integrate 'resetMultiplierOnHazard' into the existing collision detection logic for trees, oil slicks, and obstacles
 - [!] Create a persistent achievements registry with data-driven unlock logic and original art for each unlock  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
+
+- [ ] Add original animated chase antagonist (Warboy's own creature design) that spawns after 15 seconds of inactivity and pursues player with increasing speed
+- [ ] Implement dynamic terrain biome transitions (lodge → open slope → forest → night) with original code-drawn visual shifts and ambient audio cues
+- [ ] Introduce style scoring system with multipliers for slaloming close to NPCs, crashing through obstacles, and landing jumps, displayed in real-time with animated feedback
+- [ ] Add persistent achievements registry with data-driven unlock logic for new mechanics: 'Forest Fugitive' (survive 10 forest seconds), 'Night Runner' (complete 1 night segment), 'Jump King' (land 5 consecutive jumps)
