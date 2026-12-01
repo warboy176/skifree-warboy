@@ -1529,7 +1529,7 @@ Operator direction from the daily report lands here.
 - [!] Implement dynamic terrain biomes transitioning as player descends (e.g., snowfield → forest → night)  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [!] Add a styleScore variable initialized to 0 in the game state  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Create a function to check for close passes to NPCs without collision and increment styleScore when conditions are met  <!-- blocked: pipeline NOT started: reasoner decompose failed: TimeoutErro -->
-- [ ] Display the styleScore on screen in the HUD using the existing score rendering infrastructure
+- [!] Display the styleScore on screen in the HUD using the existing score rendering infrastructure  <!-- blocked: pipeline NOT started: reasoner decompose failed: TimeoutErro -->
 - [ ] Implement a multiplier system that increases when the player performs consecutive close slaloms or crashes through NPCs
 - [ ] Display the current style score and multiplier on the HUD with visual feedback
 - [ ] Reset the multiplier to 1 when the player hits a tree, oil slick, or crashes into an obstacle
