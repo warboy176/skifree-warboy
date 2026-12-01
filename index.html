@@ -12890,6 +12890,14 @@ function drawStyleBonusCounter() {
   ctx.fillText(game.styleBonusDisplay, W - 100, HUD_H - 20);
 }
 
+function resetMultiplierOnHazard(hazardType, playerX, playerY) {
+  if (hazardType === 'tree' || hazardType === 'oilSlick' || hazardType === 'obstacle') {
+    game.trickMultiplierStartTime = Date.now();
+    game.styleBonusDisplay = 1;
+  }
+}
+
+
 
 
 
