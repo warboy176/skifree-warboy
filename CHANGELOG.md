@@ -1,4 +1,5 @@
 # Changelog
+- Integrate 'resetMultiplierOnHazard' into the existing collision detection logic for trees, oil slicks, and obstacles (resetMultiplierOnHazard)
 - Update score display to show real-time style bonus counter (initStyleBonusCounter, updateStyleBonusCounter, drawStyleBonusCounter)
 - Add original Warboy-designed chase antagonist with unique movement pattern and visual style, appearing after 10 seconds of inactivity (initChaseAntagonist, updateChaseAntagonist)
 - Make the registry auto-update across sessions using localStorage, preserving progress on new hazards, NPCs, and mechanics even after game restart (loadGameProgress, saveGameProgress)
