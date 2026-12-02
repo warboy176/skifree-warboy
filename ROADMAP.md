@@ -1544,3 +1544,5 @@ Operator direction from the daily report lands here.
 - [ ] Implement dynamic terrain biome transitions (lodge → open slope → forest → night) with original code-drawn visual shifts and ambient audio cues
 - [ ] Introduce style scoring system with multipliers for slaloming close to NPCs, crashing through obstacles, and landing jumps, displayed in real-time with animated feedback
 - [ ] Add persistent achievements registry with data-driven unlock logic for new mechanics: 'Forest Fugitive' (survive 10 forest seconds), 'Night Runner' (complete 1 night segment), 'Jump King' (land 5 consecutive jumps)
+
+- [ ] Grow the achievements registry to cover the current scorable interactions (quality-audit)
