@@ -1537,7 +1537,7 @@ Operator direction from the daily report lands here.
 - [!] Create a persistent achievements registry with data-driven unlock logic and original art for each unlock  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 
 - [!] Define a new ChaseAntagonist class with a single frame of original pixel art drawn in code  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
-- [ ] Add a timer to track player inactivity, starting when the game begins or after the player starts skiing
+- [!] Add a timer to track player inactivity, starting when the game begins or after the player starts skiing  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [ ] Define a function to spawn the ChaseAntagonist at a safe distance behind the player after 15 seconds of no input
 - [ ] Ensure the ChaseAntagonist is only spawned once and does not reappear after being defeated or reset
 - [ ] Add movement logic where the ChaseAntagonist follows the player with a base speed
