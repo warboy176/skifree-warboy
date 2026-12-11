@@ -693,6 +693,8 @@ triggerEatenState();
     const simDt=Math.min(dt,.04)*(fastMode?2:1);
     if(game.state===GameState.PLAYING){
       updatePlayer(simDt);
+updateChaseAntagonistSpeed(game, dt);
+
 updateSnowDensity(dt);
 
 updateAntagonistVisibility(dt);
@@ -12896,6 +12898,18 @@ function resetMultiplierOnHazard(hazardType, playerX, playerY) {
     game.styleBonusDisplay = 1;
   }
 }
+
+function updateChaseAntagonistSpeed(game, dt) {
+  const MAX_SPEED = 400;
+  for (let i = 0; i < game.npcSkiers.length; i++) {
+    const skier = game.npcSkiers[i];
+    if (skier.type === 'chase') {
+      skier.speed += 0.001 * dt;
+      skier.speed = Math.min(skier.speed, MAX_SPEED);
+    }
+  }
+}
+
 
 
 
