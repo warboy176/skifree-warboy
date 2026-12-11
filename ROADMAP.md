@@ -1541,7 +1541,7 @@ Operator direction from the daily report lands here.
 - [!] Define a function to spawn the ChaseAntagonist at a safe distance behind the player after 15 seconds of no input  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [!] Ensure the ChaseAntagonist is only spawned once and does not reappear after being defeated or reset  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [!] Add movement logic where the ChaseAntagonist follows the player with a base speed  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
-- [ ] Increase the ChaseAntagonist's speed over time as it chases
+- [x] Increase the ChaseAntagonist's speed over time as it chases
 - [ ] Ensure the ChaseAntagonist only appears and moves during PLAYING state and does not interfere with existing game loop or collision system
 - [ ] Implement dynamic terrain biome transitions (lodge → open slope → forest → night) with original code-drawn visual shifts and ambient audio cues
 - [ ] Introduce style scoring system with multipliers for slaloming close to NPCs, crashing through obstacles, and landing jumps, displayed in real-time with animated feedback
