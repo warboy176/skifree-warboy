@@ -1542,7 +1542,7 @@ Operator direction from the daily report lands here.
 - [!] Ensure the ChaseAntagonist is only spawned once and does not reappear after being defeated or reset  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [!] Add movement logic where the ChaseAntagonist follows the player with a base speed  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [x] Increase the ChaseAntagonist's speed over time as it chases
-- [ ] Ensure the ChaseAntagonist only appears and moves during PLAYING state and does not interfere with existing game loop or collision system
+- [!] Ensure the ChaseAntagonist only appears and moves during PLAYING state and does not interfere with existing game loop or collision system  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
 - [ ] Implement dynamic terrain biome transitions (lodge → open slope → forest → night) with original code-drawn visual shifts and ambient audio cues
 - [ ] Introduce style scoring system with multipliers for slaloming close to NPCs, crashing through obstacles, and landing jumps, displayed in real-time with animated feedback
 - [ ] Add persistent achievements registry with data-driven unlock logic for new mechanics: 'Forest Fugitive' (survive 10 forest seconds), 'Night Runner' (complete 1 night segment), 'Jump King' (land 5 consecutive jumps)
