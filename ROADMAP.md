@@ -1543,7 +1543,10 @@ Operator direction from the daily report lands here.
 - [!] Add movement logic where the ChaseAntagonist follows the player with a base speed  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [x] Increase the ChaseAntagonist's speed over time as it chases
 - [!] Ensure the ChaseAntagonist only appears and moves during PLAYING state and does not interfere with existing game loop or collision system  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
-- [ ] Implement dynamic terrain biome transitions (lodge → open slope → forest → night) with original code-drawn visual shifts and ambient audio cues
+- [ ] Add biome transition triggers based on player distance traveled, starting from lodge and advancing through open slope, forest, and night
+- [ ] Implement original code-drawn visual shifts: change background color palette and snow texture patterns for each biome
+- [ ] Introduce ambient audio cues (e.g., wind, birds, distant drones) that change with biome transitions, using Web Audio API with original synthesized sounds
+- [ ] Ensure biome transitions are smooth and synchronized with scrolling slope, without altering existing game loop or collision logic
 - [ ] Introduce style scoring system with multipliers for slaloming close to NPCs, crashing through obstacles, and landing jumps, displayed in real-time with animated feedback
 - [ ] Add persistent achievements registry with data-driven unlock logic for new mechanics: 'Forest Fugitive' (survive 10 forest seconds), 'Night Runner' (complete 1 night segment), 'Jump King' (land 5 consecutive jumps)
 
