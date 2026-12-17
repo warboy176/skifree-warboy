@@ -1543,7 +1543,11 @@ Operator direction from the daily report lands here.
 - [!] Add movement logic where the ChaseAntagonist follows the player with a base speed  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [x] Increase the ChaseAntagonist's speed over time as it chases
 - [!] Ensure the ChaseAntagonist only appears and moves during PLAYING state and does not interfere with existing game loop or collision system  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
-- [ ] Add biome transition triggers based on player distance traveled, starting from lodge and advancing through open slope, forest, and night
+- [ ] Define biome transition distances as player progress milestones in the game state
+- [ ] Create a function to check if player distance has reached the next biome threshold
+- [ ] Implement a function to update the current biome and trigger visual changes when threshold is crossed
+- [ ] Add a function to reset or adjust obstacle and NPC spawn patterns based on the new biome
+- [ ] Ensure all visual changes use only original Warboy art and are rendered in the existing canvas context
 - [ ] Implement original code-drawn visual shifts: change background color palette and snow texture patterns for each biome
 - [ ] Introduce ambient audio cues (e.g., wind, birds, distant drones) that change with biome transitions, using Web Audio API with original synthesized sounds
 - [ ] Ensure biome transitions are smooth and synchronized with scrolling slope, without altering existing game loop or collision logic
