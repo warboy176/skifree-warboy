@@ -1543,7 +1543,7 @@ Operator direction from the daily report lands here.
 - [!] Add movement logic where the ChaseAntagonist follows the player with a base speed  <!-- blocked: pipeline: item INCOMPLETE — 0/4 landed, 0 unspecifiable, 2 e -->
 - [x] Increase the ChaseAntagonist's speed over time as it chases
 - [!] Ensure the ChaseAntagonist only appears and moves during PLAYING state and does not interfere with existing game loop or collision system  <!-- blocked: pipeline: item INCOMPLETE — 0/6 landed, 0 unspecifiable, 3 e -->
-- [ ] Define biome transition distances as player progress milestones in the game state
+- [!] Define biome transition distances as player progress milestones in the game state  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [ ] Create a function to check if player distance has reached the next biome threshold
 - [ ] Implement a function to update the current biome and trigger visual changes when threshold is crossed
 - [ ] Add a function to reset or adjust obstacle and NPC spawn patterns based on the new biome
