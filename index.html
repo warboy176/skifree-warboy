@@ -12911,10 +12911,11 @@ function updateChaseAntagonistSpeed(game, dt) {
 }
 
 function checkBiomeThreshold(playerX, game) {
-  const thresholds = game.biomeThresholds;
-  const nextThresholdIndex = thresholds.findIndex(threshold => playerX * METERS_PER_PIXEL < threshold);
-  if (nextThresholdIndex === -1) return false;
-  return playerX * METERS_PER_PIXEL >= thresholds[nextThresholdIndex];
+  const thresholds = BIOME_THRESHOLDS;
+  const nextThresholdIndex = game.milestone;
+  if (nextThresholdIndex >= thresholds.length) return false;
+  const nextThreshold = thresholds[nextThresholdIndex] * METERS_PER_PIXEL;
+  return playerX >= nextThreshold;
 }
 
 
