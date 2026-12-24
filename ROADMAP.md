@@ -1546,7 +1546,7 @@ Operator direction from the daily report lands here.
 - [!] Define biome transition distances as player progress milestones in the game state  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [x] Create a function to check if player distance has reached the next biome threshold
 - [!] Implement a function to update the current biome and trigger visual changes when threshold is crossed  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
-- [ ] Add a function to reset or adjust obstacle and NPC spawn patterns based on the new biome
+- [!] Add a function to reset or adjust obstacle and NPC spawn patterns based on the new biome  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [ ] Ensure all visual changes use only original Warboy art and are rendered in the existing canvas context
 - [ ] Implement original code-drawn visual shifts: change background color palette and snow texture patterns for each biome
 - [ ] Introduce ambient audio cues (e.g., wind, birds, distant drones) that change with biome transitions, using Web Audio API with original synthesized sounds
