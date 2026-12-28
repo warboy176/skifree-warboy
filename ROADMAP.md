@@ -1548,7 +1548,10 @@ Operator direction from the daily report lands here.
 - [!] Implement a function to update the current biome and trigger visual changes when threshold is crossed  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Add a function to reset or adjust obstacle and NPC spawn patterns based on the new biome  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Ensure all visual changes use only original Warboy art and are rendered in the existing canvas context  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
-- [ ] Implement original code-drawn visual shifts: change background color palette and snow texture patterns for each biome
+- [ ] Define biome transition triggers based on player distance traveled
+- [ ] Create a foundation function to update background color palette per biome
+- [ ] Implement a function to switch snow texture patterns based on current biome
+- [ ] Add biome-specific visual state to the game loop for smooth transitions
 - [ ] Introduce ambient audio cues (e.g., wind, birds, distant drones) that change with biome transitions, using Web Audio API with original synthesized sounds
 - [ ] Ensure biome transitions are smooth and synchronized with scrolling slope, without altering existing game loop or collision logic
 - [ ] Introduce style scoring system with multipliers for slaloming close to NPCs, crashing through obstacles, and landing jumps, displayed in real-time with animated feedback
