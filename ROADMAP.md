@@ -1548,7 +1548,7 @@ Operator direction from the daily report lands here.
 - [!] Implement a function to update the current biome and trigger visual changes when threshold is crossed  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Add a function to reset or adjust obstacle and NPC spawn patterns based on the new biome  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [!] Ensure all visual changes use only original Warboy art and are rendered in the existing canvas context  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
-- [ ] Define biome transition triggers based on player distance traveled
+- [!] Define biome transition triggers based on player distance traveled  <!-- blocked: pipeline: item INCOMPLETE — 0/2 landed, 0 unspecifiable, 1 e -->
 - [ ] Create a foundation function to update background color palette per biome
 - [ ] Implement a function to switch snow texture patterns based on current biome
 - [ ] Add biome-specific visual state to the game loop for smooth transitions
