@@ -13038,6 +13038,18 @@ function checkBiomeThreshold(playerX, game) {
   return playerX >= nextThreshold;
 }
 
+function initBiomeColorPalette() {
+  game.biomeColorPalette = new Map();
+  for (const biome in BIOME_TINTS) {
+    const color = BIOME_TINTS[biome].color;
+    const r = parseInt(color.substr(1, 2), 16);
+    const g = parseInt(color.substr(3, 2), 16);
+    const b = parseInt(color.substr(5, 2), 16);
+    game.biomeColorPalette.set(biome, [r, g, b]);
+  }
+}
+
+
 
 
 
