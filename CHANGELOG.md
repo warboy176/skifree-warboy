@@ -1,4 +1,5 @@
 # Changelog
+- Create a foundation function to update background color palette per biome (initBiomeColorPalette, updateBiomeColorPalette)
 - Create a function to check if player distance has reached the next biome threshold (checkBiomeThreshold)
 - Increase the ChaseAntagonist's speed over time as it chases (updateChaseAntagonistSpeed)
 - Integrate 'resetMultiplierOnHazard' into the existing collision detection logic for trees, oil slicks, and obstacles (resetMultiplierOnHazard)
