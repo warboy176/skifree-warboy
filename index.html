@@ -13049,6 +13049,21 @@ function initBiomeColorPalette() {
   }
 }
 
+function updateBiomeColorPalette(dt) {
+  const biomeTransitionProgress = Math.min(game.biomeTransitionProgress / BIOME_TINT_DURATION, 1);
+  const currentTint = BIOME_TINTS[game.currentBiome];
+  const fromTint = BIOME_TINTS[game.biomeTintFrom];
+  
+  if (!fromTint || !currentTint) return;
+  
+  const r = Math.round(fromTint.r + (currentTint.r - fromTint.r) * biomeTransitionProgress);
+  const g = Math.round(fromTint.g + (currentTint.g - fromTint.g) * biomeTransitionProgress);
+  const b = Math.round(fromTint.b + (currentTint.b - fromTint.b) * biomeTransitionProgress);
+  
+  ctx.fillStyle = `rgb(${r}, ${g}, ${b})`;
+}
+
+
 
 
 
